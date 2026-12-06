@@ -1,4 +1,11 @@
-## Hi there 👋
+### Hi, I'm Esmeralda Campbell 👋
+
+I'm a first-year undergraduate pursuing a **B.S. in Software Engineering (Pre-Law Track)** at **Georgia Southern University**. I'm interested in building clean, practical software and exploring where technology intersects with law, policy, and operations.
+
+- 🌱 **Currently Learning:** Python, Git/GitHub, and core software engineering fundamentals
+- 🎮 **Past Build:** Collaborated on a student engineering team at the **SMASH Academy (Spelman College)** to build a 2D side-scrolling platformer in **Godot Engine (GDScript)**, coding player movement mechanics and leading level playtesting/debugging
+- 🎯 **Goal:** Seeking **Summer 2027** internships in Software Engineering, QA/Technical Operations, or Legal/Policy in **Atlanta** or **New York City**
+- 📫 **Reach Me:** esmeraldacampbell08@gmail.com
 
 <!--
 **esmeralda-campbell/esmeralda-campbell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
